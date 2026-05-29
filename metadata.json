@@ -1,0 +1,6 @@
+{
+  "name": "AI VC Interviewer",
+  "description": "与 4 种不同投资风格的 AI 投资人进行真实、深度的融资路演面试，并获得专业的 6 维投资评估报告。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
